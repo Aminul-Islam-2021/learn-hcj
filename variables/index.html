@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Variables in JavaScript</h2>
+   
+
+    <p>
+      In JavaScript, a variable is a container for storing data values. You can
+      declare a variable using the `var`, `let`, or `const` keywords. The choice
+      of keyword depends on the scope and mutability of the variable.
+    </p>
+    <h4>Declaration and Initialization</h4>
+     <h3>There are three ways to declare a variable in JavaScript:</h3>
+    <h3>
+        1. `var`: This is the traditional way to declare a variable. Variables declared
+             with `var` are function-scoped and can be re-declared and updated.
+        <br />
+        2. `let`: This is a newer way to declare a variable introduced in ES6. Variables
+             declared with `let` are block-scoped and can be updated but not re-declared
+             within the same scope.
+        <br />
+        3. `const`: This is also introduced in ES6 and is used to declare constants. Variables
+             declared with `const` are block-scoped and cannot be updated or re-declared.
+    </h3>
+    <p>
+      You can declare a variable without initializing it, or you can declare and
+      initialize it at the same time. For example:
+
+        <pre>
+            // Declaration without initialization
+            var x;
+            let y;
+            const z; // This will cause an error because const must be initialized
+    
+            // Declaration with initialization
+            var a = 10;
+            let b = 20;
+            const c = 30; // This is valid because const is initialized
+        </pre>
+
+    </p>
+
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
